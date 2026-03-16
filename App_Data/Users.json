@@ -1,0 +1,112 @@
+[
+    {
+        "Name": "administrateur",
+        "Email": "master@app.net",
+        "Password": "S4VzJg+yuLVrtp6gTvyn4ZT5Z3BDVEiqJYgxJWe8Y/I=BkJ2SdJ4hagqUSGplfcYAiynSno=",
+        "Access": 3,
+        "Blocked": false,
+        "Verified": true,
+        "Notify": true,
+        "Avatar": "/App_Assets/Users/5aa8957d-e980-4cac-b915-aaa63d0909f1.jpeg",
+        "Id": 1
+    },
+    {
+        "Name": "Modérateur",
+        "Email": "admin@app.net",
+        "Password": "S4VzJg+yuLVrtp6gTvyn4ZT5Z3BDVEiqJYgxJWe8Y/I=BkJ2SdJ4hagqUSGplfcYAiynSno=",
+        "Access": 3,
+        "Blocked": false,
+        "Verified": true,
+        "Notify": true,
+        "Avatar": "/App_Assets/Users/5aa8957d-e980-4cac-b915-aaa63d0909f1.jpeg",
+        "Id": 2
+    },
+    {
+        "Name": "Charlot",
+        "Email": "charlot@yopmail.com",
+        "Password": "WrlJ2Wm2NgzA2bjAfyXIheughlqhxwl1Niuv60gVij8=M54D55bnJyGmTUGOmB1gdr1cjxU=",
+        "Access": 1,
+        "Blocked": false,
+        "Verified": true,
+        "Notify": true,
+        "Avatar": "/App_Assets/Users/no_avatar.png",
+        "Id": 3
+    },
+    {
+        "Name": "vlad",
+        "Email": "vlad@yopmail.com",
+        "Password": "M5xw3OxtavHAPpi5cTf1LLLXfFTlXic/wW39gUXUEa0=JZMH6Yd76izuWJwYdl+SE6r30Qo=",
+        "Access": 2,
+        "Blocked": false,
+        "Verified": true,
+        "Notify": false,
+        "Avatar": "/App_Assets/Users/no_avatar.png",
+        "Id": 4
+    },
+    {
+        "Name": "lf",
+        "Email": "louis.felix.audet@gmail.com",
+        "Password": "mW1G9IcJvtpR4SLtV+9d0cdvcq1DR91G4vAAD+PBGps=4fSKawMPYKIbW0GeqokcG5bOmxM=",
+        "Access": 2,
+        "Blocked": false,
+        "Verified": true,
+        "Notify": true,
+        "Avatar": "/App_Assets/Users/958410ed-6e8a-462c-88ca-25d4bf08b3ab.jpeg",
+        "Id": 5
+    },
+    {
+        "Name": "charlie",
+        "Email": "charlie.hehe@yopmail.com",
+        "Password": "jtdf15Aj1wY739+oKy6s95Yz1Djh9npGT4YGzLAuG2w=tBYcvPuU9Y3ajW3WqFnBXgSeYU4=",
+        "Access": 2,
+        "Blocked": false,
+        "Verified": true,
+        "Notify": false,
+        "Avatar": "/App_Assets/Users/no_avatar.png",
+        "Id": 6
+    },
+    {
+        "Name": "Eric",
+        "Email": "ericaudet@gmail.com",
+        "Password": "eDQCY7NPmF+nrrUU4PjyV1Te0Kr6rYaaWfSz4NCt69k=lQGv6RTRsQUSSC7G2eaaU8t1aB8=",
+        "Access": 2,
+        "Blocked": false,
+        "Verified": true,
+        "Notify": true,
+        "Avatar": "/App_Assets/Users/no_avatar.png",
+        "Id": 7
+    },
+    {
+        "Name": "camille",
+        "Email": "camille@yopmail.com",
+        "Password": "F2kRHNMWTaKUIhFKWxujxVIy9+7iOzx3tADSv290WOQ=Ccs/1y1hWWirKOQNfLAI5CXLykU=",
+        "Access": 2,
+        "Blocked": false,
+        "Verified": true,
+        "Notify": true,
+        "Avatar": "/App_Assets/Users/no_avatar.png",
+        "Id": 8
+    },
+    {
+        "Name": "caroline",
+        "Email": "caroline@yopmail.com",
+        "Password": "NLgxRzc6PVodYqEyfdeMhRLF4JTFNoZKIhYZTdzplyc=Lt3ZwFmg8wfTaXMie9gBnSxXtX0=",
+        "Access": 2,
+        "Blocked": false,
+        "Verified": true,
+        "Notify": false,
+        "Avatar": "/App_Assets/Users/no_avatar.png",
+        "Id": 9
+    },
+    {
+        "Name": "Marie-Eve",
+        "Email": "marieeve@yopmail.com",
+        "Password": "P2uxuxwdd4EAHl+VdXJ2LdiryVznagmCZIdOqUdz3b8=ww7K+gKF2fFcjuJHAZTeMoUB6e0=",
+        "Access": 2,
+        "Blocked": false,
+        "Verified": true,
+        "Notify": false,
+        "Avatar": "/App_Assets/Users/no_avatar.png",
+        "Id": 10
+    }
+]

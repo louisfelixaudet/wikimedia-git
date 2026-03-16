@@ -1,0 +1,16 @@
+﻿@model Models.Media
+@{ ViewBag.PageTitle = "Détails"; }
+
+<div id="MediaDetailsPanel">
+    @Html.Partial("GetMediasDetails", Model);
+</div>
+<script>
+    $(() => {
+        let mediasDetail =
+            new AutoRefreshedPanel(
+                "MediaDetailsPanel",
+                "/Medias/GetMediasDetails/@Model.Id",
+                5,
+                null);
+    });
+</script>
